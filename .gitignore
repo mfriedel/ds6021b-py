@@ -12,5 +12,5 @@ wheels/
 # Virtual environments
 .venv
 
-# Instructor-only: names the model behind each f1..f5. Do not publish.
+# Instructor-only
 TEACHING_NOTES.md
